@@ -1,0 +1,9 @@
+materials/
+mlflow_demo/artifacts/
+
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+mlruns/

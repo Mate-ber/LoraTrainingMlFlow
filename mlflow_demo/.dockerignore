@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+*.pyc
+.DS_Store
+artifacts
+mlruns
+postgres-data
+minio-data
